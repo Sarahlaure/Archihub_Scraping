@@ -48,6 +48,14 @@
         "type": "competition"
     },
     {
+        "title": "Results: Tactical Urbanism NOW!",
+        "link": "https://competitions.archi/competition/results-tactical-urbanism-now/",
+        "deadline": "17th February 2027",
+        "deadline_iso": "2027-02-17T00:00:00",
+        "description": "Terraviva has officially released the complete list of awarded projects of the architecture contest entitled “Tactical Urbanism NOW!”. Amazon River Dwellers Submission: 17th February 2027 Registration: 14th February 2027 Location: Concept Language: E...",
+        "type": "competition"
+    },
+    {
         "title": "Dzepane Fortress Competition",
         "link": "https://competitions.archi/competition/dzepane-fortress-competition/",
         "deadline": "21st May 2027",
@@ -80,14 +88,6 @@
         "type": "competition"
     },
     {
-        "title": "Beach Revolution Awards: Reimagining the Italian Coastline",
-        "link": "https://competitions.archi/competition/beach-revolution-awards-reimagining-the-italian-coastline/",
-        "deadline": "31st May 2027",
-        "deadline_iso": "2027-05-31T00:00:00",
-        "description": "Media exposure Overview 2027 marks a major turning point for the Italian seaside industry. With the end of automatic renewals for beach concessions across Italy, a new chapter of investment, spatial experimentation, and coastal redevelopment is about...",
-        "type": "competition"
-    },
-    {
         "title": "UNBUILT 2027 Award",
         "link": "https://architecturecompetitions.com/unbuilt2027/",
         "deadline": "Unknown",
@@ -104,11 +104,11 @@
         "type": "competition"
     },
     {
-        "title": "Vancouver Tall Challenge",
-        "link": "https://bustler.net/competitions/latest/10563/vancouver-tall-challenge",
-        "deadline": "Mon, Nov 30, 2026",
-        "deadline_iso": "2026-11-30T00:00:00",
-        "description": "Listed on Bustler",
+        "title": "VANCOUVER TALL CHALLANGE",
+        "link": "https://architecturecompetitions.com/vancouvertallchallenge",
+        "deadline": "Unknown",
+        "deadline_iso": null,
+        "description": "VANCOUVER TALL CHALLANGE",
         "type": "competition"
     },
     {
@@ -232,22 +232,6 @@
         "type": "competition"
     },
     {
-        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
-        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
-        "deadline": "Jan 11, 2027",
-        "deadline_iso": "2027-01-11T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "Buildner’s Unbuilt Award 2027",
-        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
-        "deadline": "Oct 18, 2027",
-        "deadline_iso": "2027-10-18T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "Bellano Cotton Mill Museum",
         "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
         "deadline": "May 25, 2027",
@@ -264,10 +248,10 @@
         "type": "competition"
     },
     {
-        "title": "The Architect’s Chair – Stockholm Furniture Fair Edition",
-        "link": "https://bustler.net/competitions/10576/the-architect-s-chair-stockholm-furniture-fair-edition",
-        "deadline": "Jan 5, 2027",
-        "deadline_iso": "2027-01-05T00:00:00",
+        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
+        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
+        "deadline": "Jan 11, 2027",
+        "deadline_iso": "2027-01-11T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -280,6 +264,22 @@
         "type": "competition"
     },
     {
+        "title": "The Architect’s Chair – Stockholm Furniture Fair Edition",
+        "link": "https://bustler.net/competitions/10576/the-architect-s-chair-stockholm-furniture-fair-edition",
+        "deadline": "Jan 5, 2027",
+        "deadline_iso": "2027-01-05T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Buildner’s Unbuilt Award 2027",
+        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
+        "deadline": "Oct 18, 2027",
+        "deadline_iso": "2027-10-18T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
         "title": "Schrödinger’s Room Edition #3",
         "link": "https://bustler.net/competitions/latest/10180/schr-dinger-s-room-edition-3",
         "deadline": "Mon, Jan 25, 2027",
@@ -288,10 +288,10 @@
         "type": "competition"
     },
     {
-        "title": "Kinderspace: Architecture for Children's Development competition / Edition #4",
-        "link": "https://bustler.net/competitions/latest/10503/kinderspace-architecture-for-children-s-development-competition-edition-4",
-        "deadline": "Mon, Nov 30, 2026",
-        "deadline_iso": "2026-11-30T00:00:00",
+        "title": "Persian Garden Suite International Design Competition",
+        "link": "https://bustler.net/competitions/latest/10596/persian-garden-suite-international-design-competition",
+        "deadline": "Wed, Mar 31, 2027",
+        "deadline_iso": "2027-03-31T00:00:00",
         "description": "Listed on Bustler",
         "type": "competition"
     }
