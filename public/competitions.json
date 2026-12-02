@@ -1,10 +1,10 @@
 [
     {
-        "title": "BRUGNERA FUTURA Competition",
-        "link": "https://competitions.archi/competition/brugnera-futura-competition/",
-        "deadline": "26th March 2027",
-        "deadline_iso": "2027-03-26T00:00:00",
-        "description": "BRUGNERA FUTURA Competition Terraviva launches BRUGNERA FUTURA, a new international competition structured in 2 Phases that challenges participants to transform a former industrial site into a vibrant new urban district shaped by  architecture, lands...",
+        "title": "Buildner’s Unbuilt Award 2027 / €50,000 Prize",
+        "link": "https://competitions.archi/competition/buildners-unbuilt-award-2027-e50000-prize/",
+        "deadline": "18th October 2027",
+        "deadline_iso": "2027-10-18T00:00:00",
+        "description": "Buildner’s Unbuilt Award 2027 / €50,000 Prize Buildner’s Unbuilt Award 2027, celebrating its third edition, honors the boundless creativity and visionary spirit of architecture. The competition shines a spotlight on the significance of unrealized des...",
         "type": "competition"
     },
     {
@@ -193,10 +193,10 @@
     },
     {
         "title": "Italy Olive Pavilion",
-        "link": "https://architecturecompetitions.com/italyolivepavilion/",
-        "deadline": "Unknown",
-        "deadline_iso": null,
-        "description": "new",
+        "link": "https://bustler.net/competitions/10750/italy-olive-pavilion",
+        "deadline": "Jul 5, 2027",
+        "deadline_iso": "2027-07-05T00:00:00",
+        "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
@@ -225,10 +225,18 @@
     },
     {
         "title": "Competition winners revealed!",
-        "link": "https://architecturecompetitions.com/underbridge2/",
+        "link": "https://architecturecompetitions.com/unbuilt2026/",
         "deadline": "Unknown",
         "deadline_iso": null,
         "description": "Competition winners revealed!",
+        "type": "competition"
+    },
+    {
+        "title": "The Architect’s Chair – Stockholm Furniture Fair Edition",
+        "link": "https://bustler.net/competitions/10576/the-architect-s-chair-stockholm-furniture-fair-edition",
+        "deadline": "Jan 5, 2027",
+        "deadline_iso": "2027-01-05T00:00:00",
+        "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
@@ -236,14 +244,6 @@
         "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
         "deadline": "May 25, 2027",
         "deadline_iso": "2027-05-25T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "New York High Falls Riverfront Market",
-        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
-        "deadline": "Jan 18, 2027",
-        "deadline_iso": "2027-01-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -256,18 +256,18 @@
         "type": "competition"
     },
     {
-        "title": "Museum of Emotions #9",
-        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
-        "deadline": "Feb 22, 2027",
-        "deadline_iso": "2027-02-22T00:00:00",
+        "title": "New York High Falls Riverfront Market",
+        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
+        "deadline": "Jan 18, 2027",
+        "deadline_iso": "2027-01-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "The Architect’s Chair – Stockholm Furniture Fair Edition",
-        "link": "https://bustler.net/competitions/10576/the-architect-s-chair-stockholm-furniture-fair-edition",
-        "deadline": "Jan 5, 2027",
-        "deadline_iso": "2027-01-05T00:00:00",
+        "title": "2027 Lyceum Fellowship - Town Housing",
+        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
+        "deadline": "May 27, 2027",
+        "deadline_iso": "2027-05-27T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -276,6 +276,14 @@
         "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
         "deadline": "Oct 18, 2027",
         "deadline_iso": "2027-10-18T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Museum of Emotions #9",
+        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
+        "deadline": "Feb 22, 2027",
+        "deadline_iso": "2027-02-22T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
