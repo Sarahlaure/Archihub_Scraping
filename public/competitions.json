@@ -48,11 +48,19 @@
         "type": "competition"
     },
     {
+        "title": "The Italy Olive Pavilion competition",
+        "link": "https://competitions.archi/competition/the-italy-olive-pavilion-competition/",
+        "deadline": "5th July 2027",
+        "deadline_iso": "2027-07-05T00:00:00",
+        "description": "From tree to mill. The Italy Olive Pavilion competition, organised by Buildner in partnership with Casa Maremma, invites participants to design a small, working olive oil mill and retreat pavilion within the existing grove. Proposals should bring pro...",
+        "type": "competition"
+    },
+    {
         "title": "Results: Tactical Urbanism NOW!",
         "link": "https://competitions.archi/competition/results-tactical-urbanism-now/",
-        "deadline": "17th February 2027",
-        "deadline_iso": "2027-02-17T00:00:00",
-        "description": "Terraviva has officially released the complete list of awarded projects of the architecture contest entitled “Tactical Urbanism NOW!”. Amazon River Dwellers Submission: 17th February 2027 Registration: 14th February 2027 Location: Concept Language: E...",
+        "deadline": "Unknown",
+        "deadline_iso": null,
+        "description": "Terraviva has officially released the complete list of awarded projects of the architecture contest entitled “Tactical Urbanism NOW!”.",
         "type": "competition"
     },
     {
@@ -61,6 +69,14 @@
         "deadline": "21st May 2027",
         "deadline_iso": "2027-05-21T00:00:00",
         "description": "Terraviva launches Dzepane Fortress, a new international architecture competition that invites participants  to reimagine a fortress in North Macedonia as a new hub for community life through a creative adaptive  reuse intervention…  Prizes up to 8.0...",
+        "type": "competition"
+    },
+    {
+        "title": "BRUGNERA FUTURA Competition",
+        "link": "https://competitions.archi/competition/brugnera-futura-competition/",
+        "deadline": "26th March 2027",
+        "deadline_iso": "2027-03-26T00:00:00",
+        "description": "Terraviva launches BRUGNERA FUTURA, a new international competition structured in 2 Phases that challenges participants to transform a former industrial site into a vibrant new urban district shaped by  architecture, landscape and public life.  Prize...",
         "type": "competition"
     },
     {
@@ -77,14 +93,6 @@
         "deadline": "22nd December 2026",
         "deadline_iso": "2026-12-22T00:00:00",
         "description": "s Register for FREE today for one of India’s Largest Student Design Competitions: Saint-Gobain Transparence 21.0! Win from ₹7 lakh worth of prizes and gain national recognition for your design! Competition Theme: Future Workplaces – Light. Sustainabl...",
-        "type": "competition"
-    },
-    {
-        "title": "Wonder Global Design Awards 2026 Season 2",
-        "link": "https://competitions.archi/competition/wonder-global-design-awards-2026-season-2/",
-        "deadline": "30th November 2026",
-        "deadline_iso": "2026-11-30T00:00:00",
-        "description": "Winner Benefits Questioning is power. The Wonder Global Design Awards (WGA) is an international competition established to advance the creative and design industries. WGA operates on the conviction that exceptional design possesses the power to trans...",
         "type": "competition"
     },
     {
@@ -240,26 +248,10 @@
         "type": "competition"
     },
     {
-        "title": "Buildner’s Unbuilt Award 2027",
-        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
-        "deadline": "Oct 18, 2027",
-        "deadline_iso": "2027-10-18T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "2027 Concrete Masonry Competition",
-        "link": "https://bustler.net/competitions/10713/2027-concrete-masonry-competition",
-        "deadline": "Jun 2, 2027",
-        "deadline_iso": "2027-06-02T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "2027 Lyceum Fellowship - Town Housing",
-        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
-        "deadline": "May 27, 2027",
-        "deadline_iso": "2027-05-27T00:00:00",
+        "title": "The Architect’s Chair – Stockholm Furniture Fair Edition",
+        "link": "https://bustler.net/competitions/10576/the-architect-s-chair-stockholm-furniture-fair-edition",
+        "deadline": "Jan 5, 2027",
+        "deadline_iso": "2027-01-05T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -272,18 +264,18 @@
         "type": "competition"
     },
     {
-        "title": "The Architect’s Chair – Stockholm Furniture Fair Edition",
-        "link": "https://bustler.net/competitions/10576/the-architect-s-chair-stockholm-furniture-fair-edition",
-        "deadline": "Jan 5, 2027",
-        "deadline_iso": "2027-01-05T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "Museum of Emotions #9",
         "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
         "deadline": "Feb 22, 2027",
         "deadline_iso": "2027-02-22T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Buildner’s Unbuilt Award 2027",
+        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
+        "deadline": "Oct 18, 2027",
+        "deadline_iso": "2027-10-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
