@@ -152,14 +152,6 @@
         "type": "competition"
     },
     {
-        "title": "TheArchitect’sChair",
-        "link": "https://architecturecompetitions.com/architectschairstockholm/",
-        "deadline": "Unknown",
-        "deadline_iso": null,
-        "description": "The Architect’s Chair",
-        "type": "competition"
-    },
-    {
         "title": "Portugal Long Table Restaurant",
         "link": "https://bustler.net/competitions/10526/portugal-long-table-restaurant",
         "deadline": "Jan 11, 2027",
@@ -240,26 +232,18 @@
         "type": "competition"
     },
     {
-        "title": "Bellano Cotton Mill Museum",
-        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
-        "deadline": "May 25, 2027",
-        "deadline_iso": "2027-05-25T00:00:00",
+        "title": "LAGI 2027 Salt Lake City",
+        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
+        "deadline": "Apr 12, 2027",
+        "deadline_iso": "2027-04-12T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "The Architect’s Chair – Stockholm Furniture Fair Edition",
-        "link": "https://bustler.net/competitions/10576/the-architect-s-chair-stockholm-furniture-fair-edition",
-        "deadline": "Jan 5, 2027",
-        "deadline_iso": "2027-01-05T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "New York High Falls Riverfront Market",
-        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
-        "deadline": "Jan 18, 2027",
-        "deadline_iso": "2027-01-18T00:00:00",
+        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
+        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
+        "deadline": "Jan 11, 2027",
+        "deadline_iso": "2027-01-11T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -272,6 +256,22 @@
         "type": "competition"
     },
     {
+        "title": "Bellano Cotton Mill Museum",
+        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
+        "deadline": "May 24, 2027",
+        "deadline_iso": "2027-05-24T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "The Architect’s Chair – Stockholm Furniture Fair Edition",
+        "link": "https://bustler.net/competitions/10576/the-architect-s-chair-stockholm-furniture-fair-edition",
+        "deadline": "Jan 5, 2027",
+        "deadline_iso": "2027-01-05T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
         "title": "Buildner’s Unbuilt Award 2027",
         "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
         "deadline": "Oct 18, 2027",
@@ -280,10 +280,10 @@
         "type": "competition"
     },
     {
-        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
-        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
-        "deadline": "Jan 11, 2027",
-        "deadline_iso": "2027-01-11T00:00:00",
+        "title": "New York High Falls Riverfront Market",
+        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
+        "deadline": "Jan 18, 2027",
+        "deadline_iso": "2027-01-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
