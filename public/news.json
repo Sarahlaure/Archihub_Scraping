@@ -1,9 +1,93 @@
 [
     {
+        "title": "Architecture for London introduces double-height living space into renovated London terrace",
+        "link": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
+        "date": "06 Dec 2026",
+        "description": "Local studio Architecture for London has renovated and extended a terraced home in Hammersmith, using a textured palette of concrete, terrazzo, marble and ash timber. The post Architecture for London introduces double-height living space into renovated London terrace appeared fir...",
+        "type": "news"
+    },
+    {
+        "title": "Six inside-out buildings that lay bare their bones",
+        "link": "https://www.dezeen.com/2026/12/06/inside-out-buildings-exoskeleton-roundup/",
+        "date": "06 Dec 2026",
+        "description": "From the Centre Pompidou to a London skyscraper bridging an underground station, here are six inside-out buildings held up by structural exoskeletons. The post Six inside-out buildings that lay bare their bones appeared first on Dezeen.",
+        "type": "news"
+    },
+    {
+        "title": "Serie Architects arranges Singapore science park around lofty glulam-enclosed plaza",
+        "link": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza/",
+        "date": "06 Dec 2026",
+        "description": "Architecture studio Serie Architects has unveiled a cluster of office and laboratory blocks that surround an enclosed plaza covered with a 27-metre-high roof supported on glulam columns. The post Serie Architects arranges Singapore science park around lofty glulam-enclosed plaza ...",
+        "type": "news"
+    },
+    {
+        "title": "Designing for Maintenance: The Long Life of Buildings After Completion",
+        "link": "https://www.archdaily.com/1189001/designing-for-maintenance-the-long-life-of-buildings-after-completion",
+        "date": "06 Dec 2026",
+        "description": "Architectural photography often presents buildings shortly after completion, with clean surfaces and carefully composed views. These images rarely show the effects of weathering, repairs, and alterations that accumulate once a building is occupied. Joints begin to admit water, ex...",
+        "type": "news"
+    },
+    {
+        "title": "Tiny House R / KMD Architekten AG",
+        "link": "https://www.archdaily.com/1189055/tiny-house-r-kmd-architekten-ag",
+        "date": "06 Dec 2026",
+        "description": "Tiny House R began with a simple question: how to live in a smaller space without giving up the place you love. The owner of a villa in Kreuzlingen found her house too large for one person, yet she was reluctant to give up its location and view of Lake Constance. Instead, she dec...",
+        "type": "news"
+    },
+    {
         "title": "Kengo Kuma’s pyramidal bathhouse opens on Copenhagen waterfront",
         "link": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
         "date": "05 Dec 2026",
         "description": "The Kai Water Culture House, a pyramidal bathhouse by Japanese studio Kengo Kuma &#38; Associates, has reached completion on Copenhagen’s waterfront. Sat on a corner plot on the city’s artificial island of Christiansholm known locally as Papirøen, or Paper Island, the 5,800-squar...",
+        "type": "news"
+    },
+    {
+        "title": "Community Pavilion / studio sādrśya",
+        "link": "https://www.archdaily.com/1189533/community-pavilion-studio-sadrsya",
+        "date": "05 Dec 2026",
+        "description": "The 95 sq m community pavilion explores how architecture can create a shared space for collective life without prescribing how a community should use it. Located at the center of a residential society, the pavilion was conceived as a common space for gatherings, celebrations, per...",
+        "type": "news"
+    },
+    {
+        "title": "House in Sanjo / Tato Architects",
+        "link": "https://www.archdaily.com/1189357/house-in-sanjo-tato-architects",
+        "date": "05 Dec 2026",
+        "description": "House in Sanjo is the renovation of a small machiya, a traditional Kyoto townhouse, facing a lane just 1.9 meters wide in central Kyoto. It occupies a 44-square-meter plot, with about 62 square meters of floor area over two stories. The client lives overseas and plans to use the ...",
+        "type": "news"
+    },
+    {
+        "title": "House A / Uso estudio",
+        "link": "https://www.archdaily.com/1189744/house-a-uso-estudio",
+        "date": "05 Dec 2026",
+        "description": "Casa A is the comprehensive renovation of a home that is part of a horizontal property (PH) originally built by a family of Italian immigrants in Saavedra, Buenos Aires—a neighborhood where a low-density residential fabric currently coexists with new buildings resulting from succ...",
+        "type": "news"
+    },
+    {
+        "title": "Odiseo Gastronomic and Leisure Center / Clavel Arquitectos",
+        "link": "https://www.archdaily.com/960992/odiseo-gastronomic-and-leisure-center-clavel-arquitectos",
+        "date": "05 Dec 2026",
+        "description": "Odiseo is the result of the desire to create a big urban leisure complex, which wants to become a reference, not only for the city of Murcia, but for the entire southeast region of Spain. Covering a total built area of 15,500 m2, the building houses two restaurants, a nightclub, ...",
+        "type": "news"
+    },
+    {
+        "title": "Studio 4 / Gil Mello Arquitetura",
+        "link": "https://www.archdaily.com/1189585/studio-4-gil-mello-arquitetura",
+        "date": "05 Dec 2026",
+        "description": "Studio 4 emerged from the need to create a versatile and personalized workspace for the client. This multifunctional space combines artistic creation, art production, an exhibition area for the artworks, and a meeting space.",
+        "type": "news"
+    },
+    {
+        "title": "CL Residence / Jaime Arena",
+        "link": "https://www.archdaily.com/1188419/cl-residence-jaime-arena",
+        "date": "05 Dec 2026",
+        "description": "Set on a plot of more than 2,500 m² where nature and the surrounding landscape lay down the rules, CL Residence stands as an aesthetic bridge between Mexico and Madrid.",
+        "type": "news"
+    },
+    {
+        "title": "Villa Argentina / 3LHD",
+        "link": "https://www.archdaily.com/1188644/villa-argentina-3lhd",
+        "date": "05 Dec 2026",
+        "description": "The reconstruction of Villa Argentina is based on preserving the architectural and cultural identity of one of Dubrovnik's most significant hotel complexes while adapting it to contemporary hospitality standards. Originally built as a private residence in 1920 and converted into ...",
         "type": "news"
     },
     {
@@ -126,41 +210,6 @@
         "type": "news"
     },
     {
-        "title": "The Importance of Materials Innovation for Sustainable Construction",
-        "link": "https://www.archdaily.com/1189756/the-importance-of-materials-innovation-for-sustainable-construction",
-        "date": "04 Dec 2026",
-        "description": "At the 2025 Venice Architecture Biennale, Alejandro Aravena and his team at ELEMENTAL presented the Basic Services Unit, a full-scale housing prototype that gave Holcim researchers an opportunity to explore how their biochar technology could store carbon in building materials. Fo...",
-        "type": "news"
-    },
-    {
-        "title": "The Shape of Production: 6 Unbuilt Projects for Food and Energy",
-        "link": "https://www.archdaily.com/1189389/the-shape-of-production-6-unbuilt-projects-for-food-and-energy",
-        "date": "04 Dec 2026",
-        "description": "Historically, and particularly since the Industrial Revolution, the way we produce goods has had the power to radically transform the environments in which we live. The process of turning raw materials into something else creates specific spatial requirements: scale, temperature,...",
-        "type": "news"
-    },
-    {
-        "title": "Onchae House / Patio Livity",
-        "link": "https://www.archdaily.com/1189535/onchae-house-patio-livity",
-        "date": "04 Dec 2026",
-        "description": "Defined by its thoughtful restraint and seamless integration with its surroundings, Onchae is a minimalist residence utilizing a controlled material palette, strategic cantilevers, and expansive glass walls to capture river views while mitigating harsh western sunlight. Situated ...",
-        "type": "news"
-    },
-    {
-        "title": "Bogsha Offices / AO Architects",
-        "link": "https://www.archdaily.com/1189540/bogsha-offices-ao-architects",
-        "date": "04 Dec 2026",
-        "description": "\"You don't take a photograph, you make it.\" This philosophy informs the design of Boqsha Offices, a workspace for a creative production house where composition, framing, and visual storytelling shape the spatial experience.",
-        "type": "news"
-    },
-    {
-        "title": "GLP A16 Integrated Service Center / JJP Architects & Planners",
-        "link": "https://www.archdaily.com/1189595/glp-a16-integrated-service-center-jjp-architects-and-planners",
-        "date": "04 Dec 2026",
-        "description": "Located in Zhaoqing, Guangdong Province, GLP Greater Bay Area Western Smart Industrial Park is a large-scale logistics development supporting the garment industry's cross-border e-commerce operations. Positioned beside the park's southern entrance, A16 Integrated Service Center s...",
-        "type": "news"
-    },
-    {
         "title": "Hanh Nguyen and Simon Sun design home in Vietnam for \"continuous reconfiguration\"",
         "link": "https://www.dezeen.com/2026/12/03/hanh-nguyen-simon-sun-ho-chi-minh-city-house-vietnam/",
         "date": "03 Dec 2026",
@@ -179,34 +228,6 @@
         "link": "https://www.dezeen.com/2026/12/03/magnus-strom-ola-mattisson-pre-designed-homes/",
         "date": "03 Dec 2026",
         "description": "Magnus Ström and Ola Mattisson have unveiled three pre-designed homes that aim to sidestep the challenges of bespoke architecture commissions. The post Magnus Ström unveils pre-designed plans for “simpler, quicker and less expensive” architect-designed homes appeared first on Dez...",
-        "type": "news"
-    },
-    {
-        "title": "Skyline House / Luciano Kruk",
-        "link": "https://www.archdaily.com/1189751/skyline-house-luciano-kruk",
-        "date": "03 Dec 2026",
-        "description": "Sited facing the sea, Skyline House is built around an initial condition: the presence of a line of sand dunes and coastal vegetation between the terrain and the horizon. The house is not immediately exposed. It emerges gradually behind the treetops of the acacias, rising to esta...",
-        "type": "news"
-    },
-    {
-        "title": "São Roque House / Tiago Wright van Deursen Arquitetura",
-        "link": "https://www.archdaily.com/1189563/sao-roque-house-tiago-wright-van-deursen-arquitetura",
-        "date": "03 Dec 2026",
-        "description": "Designed as a family home, the house was positioned to take full advantage of the site's defining feature: the Atlantic Forest, which borders the rear and one side of the property. The entire living area was conceived to ensure views of this natural setting. The site's gentle slo...",
-        "type": "news"
-    },
-    {
-        "title": "Climate under Construction Installation / Natura Futura",
-        "link": "https://www.archdaily.com/1189728/climate-under-construction-installation-natura-futura",
-        "date": "03 Dec 2026",
-        "description": "In a city like Quito, where altitude, solar radiation, and thermal variations condition how public space is inhabited, Climate under Construction offers a reflection on architecture's capacity to produce atmospheres. Developed within the framework of the Pan-American Architecture...",
-        "type": "news"
-    },
-    {
-        "title": "Cacos Apartment / Mana arquitetura",
-        "link": "https://www.archdaily.com/1189479/cacos-apartment-mana-arquitetura",
-        "date": "03 Dec 2026",
-        "description": "Designed for a couple of professors who are passionate about music and Brazilian culture, the apartment was conceived with hosting in mind. The residents enjoy gathering friends to cook and play music together, and the renovation started from this lifestyle: the kitchen, which wa...",
         "type": "news"
     },
     {
@@ -256,27 +277,6 @@
         "link": "https://www.dezeen.com/2026/12/01/dezeens-top-five-houses-of-november-2026/",
         "date": "01 Dec 2026",
         "description": "Dezeen’s houses of the month for November include a Chinese residence crafted from stainless-steel offcuts and an offbeat British home that draws on a wide range of visual references. The post Dezeen’s top five houses of November 2026 appeared first on Dezeen.",
-        "type": "news"
-    },
-    {
-        "title": "Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years",
-        "link": "https://www.dezeen.com/2026/12/01/pablo-luna-interview-iris-van-herpen-20x20/",
-        "date": "01 Dec 2026",
-        "description": "With a shared love for biomimicry, Dutch fashion designer Iris van Herpen has selected Chilean architect Pablo Luna as a key name to watch over the next two decades for Dezeen’s 20×20 project, sponsored by Kohler. The post Who is Pablo Luna? Meet the architect Iris van Herpen say...",
-        "type": "news"
-    },
-    {
-        "title": "Five architecture and design events in December from Dezeen Events Guide",
-        "link": "https://www.dezeen.com/2026/12/01/eight-architecture-and-design-events-in-december-from-dezeen-events-guide/",
-        "date": "01 Dec 2026",
-        "description": "Biennale dello Stretto and Share Architecture Festival are among the key architecture, design and art events featured in Dezeen Events Guide this December. The post Five architecture and design events in December from Dezeen Events Guide appeared first on Dezeen.",
-        "type": "news"
-    },
-    {
-        "title": "Foomann Architects designs timber-clad Melbourne home to resemble an \"urban barn\"",
-        "link": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
-        "date": "30 Nov 2026",
-        "description": "Australian architecture studio Foomann Architects has completed Taranaki Avenue, a family home in Melbourne clad in silvery spruce planks. The post Foomann Architects designs timber-clad Melbourne home to resemble an &quot;urban barn&quot; appeared first on Dezeen.",
         "type": "news"
     }
 ]
