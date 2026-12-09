@@ -248,22 +248,6 @@
         "type": "competition"
     },
     {
-        "title": "Buildner’s Unbuilt Award 2027",
-        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
-        "deadline": "Oct 18, 2027",
-        "deadline_iso": "2027-10-18T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
-        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
-        "deadline": "Jan 11, 2027",
-        "deadline_iso": "2027-01-11T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "LAGI 2027 Salt Lake City",
         "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
         "deadline": "Apr 12, 2027",
@@ -272,10 +256,10 @@
         "type": "competition"
     },
     {
-        "title": "2027 Lyceum Fellowship - Town Housing",
-        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
-        "deadline": "May 27, 2027",
-        "deadline_iso": "2027-05-27T00:00:00",
+        "title": "Buildner’s Unbuilt Award 2027",
+        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
+        "deadline": "Oct 18, 2027",
+        "deadline_iso": "2027-10-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -288,10 +272,10 @@
         "type": "competition"
     },
     {
-        "title": "Bellano Cotton Mill Museum",
-        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
-        "deadline": "May 24, 2027",
-        "deadline_iso": "2027-05-24T00:00:00",
+        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
+        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
+        "deadline": "Jan 11, 2027",
+        "deadline_iso": "2027-01-11T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -300,6 +284,14 @@
         "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
         "deadline": "Jan 18, 2027",
         "deadline_iso": "2027-01-18T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Bellano Cotton Mill Museum",
+        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
+        "deadline": "May 24, 2027",
+        "deadline_iso": "2027-05-24T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
