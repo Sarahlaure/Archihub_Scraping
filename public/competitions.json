@@ -48,6 +48,14 @@
         "type": "competition"
     },
     {
+        "title": "Urban River Reclamation Park",
+        "link": "https://competitions.archi/competition/urban-river-reclamation-park/",
+        "deadline": "13th January 2027",
+        "deadline_iso": "2027-01-13T00:00:00",
+        "description": "Introduction Urban rivers across the world have been reduced to polluted, inaccessible backyards of cities. Once vital ecological corridors and social spaces, these rivers now face neglect, encroachment, and climate-related stress. The Urban River Re...",
+        "type": "competition"
+    },
+    {
         "title": "OPEN CALL: Design a VIP lounge for the world’s largest hockey arena",
         "link": "https://competitions.archi/competition/open-call-design-a-vip-lounge-for-the-worlds-largest-hockey-arena/",
         "deadline": "30th June 2027",
@@ -96,14 +104,6 @@
         "type": "competition"
     },
     {
-        "title": "The Bath in the Lake Competition",
-        "link": "https://competitions.archi/competition/the-bath-in-the-lake-competition/",
-        "deadline": "28th February 2027",
-        "deadline_iso": "2027-02-28T00:00:00",
-        "description": "Call, Ideas Competition THE BATH IN THE LAKE competition is a Madeby initiative created to recognise architectural proposals that explore the relationship between landscape, water and architecture by taking the bathroom out of its usual setting and p...",
-        "type": "competition"
-    },
-    {
         "title": "UNBUILT 2027 Award",
         "link": "https://architecturecompetitions.com/unbuilt2027/",
         "deadline": "Unknown",
@@ -141,14 +141,6 @@
         "deadline": "Unknown",
         "deadline_iso": null,
         "description": "Manila Bay Central \r\nPark Challenge",
-        "type": "competition"
-    },
-    {
-        "title": "NEW YORK HIGH FALLSRIVERFRONT MARKET",
-        "link": "https://architecturecompetitions.com/newyorkmarket/",
-        "deadline": "Unknown",
-        "deadline_iso": null,
-        "description": "NEW YORK HIGH FALLS RIVERFRONT MARKET",
         "type": "competition"
     },
     {
@@ -232,10 +224,18 @@
         "type": "competition"
     },
     {
-        "title": "2027 Design for Freedom Competition",
-        "link": "https://bustler.net/competitions/10714/2027-design-for-freedom-competition",
-        "deadline": "Jun 2, 2027",
-        "deadline_iso": "2027-06-02T00:00:00",
+        "title": "Buildner’s Unbuilt Award 2027",
+        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
+        "deadline": "Oct 18, 2027",
+        "deadline_iso": "2027-10-18T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Museum of Emotions #9",
+        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
+        "deadline": "Feb 22, 2027",
+        "deadline_iso": "2027-02-22T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -248,26 +248,10 @@
         "type": "competition"
     },
     {
-        "title": "Buildner’s Unbuilt Award 2027",
-        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
-        "deadline": "Oct 18, 2027",
-        "deadline_iso": "2027-10-18T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "2027 Lyceum Fellowship - Town Housing",
-        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
-        "deadline": "May 27, 2027",
-        "deadline_iso": "2027-05-27T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "Museum of Emotions #9",
-        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
-        "deadline": "Feb 22, 2027",
-        "deadline_iso": "2027-02-22T00:00:00",
+        "title": "Bellano Cotton Mill Museum",
+        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
+        "deadline": "May 24, 2027",
+        "deadline_iso": "2027-05-24T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -288,26 +272,18 @@
         "type": "competition"
     },
     {
-        "title": "Portugal Long Table Restaurant",
-        "link": "https://bustler.net/competitions/10526/portugal-long-table-restaurant",
-        "deadline": "Jan 11, 2027",
-        "deadline_iso": "2027-01-11T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "Bellano Cotton Mill Museum",
-        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
-        "deadline": "May 24, 2027",
-        "deadline_iso": "2027-05-24T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "Schrödinger’s Room Edition #3",
         "link": "https://bustler.net/competitions/latest/10180/schr-dinger-s-room-edition-3",
         "deadline": "Mon, Jan 25, 2027",
         "deadline_iso": "2027-01-25T00:00:00",
+        "description": "Listed on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Portugal Long Table Restaurant",
+        "link": "https://bustler.net/competitions/latest/10526/portugal-long-table-restaurant",
+        "deadline": "Mon, Jan 11, 2027",
+        "deadline_iso": "2027-01-11T00:00:00",
         "description": "Listed on Bustler",
         "type": "competition"
     },
