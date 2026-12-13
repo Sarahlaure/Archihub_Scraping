@@ -224,26 +224,10 @@
         "type": "competition"
     },
     {
-        "title": "Museum of Emotions #9",
-        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
-        "deadline": "Feb 22, 2027",
-        "deadline_iso": "2027-02-22T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "Bellano Cotton Mill Museum",
         "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
         "deadline": "May 24, 2027",
         "deadline_iso": "2027-05-24T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
-        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
-        "deadline": "Jan 11, 2027",
-        "deadline_iso": "2027-01-11T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -260,6 +244,22 @@
         "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
         "deadline": "Oct 18, 2027",
         "deadline_iso": "2027-10-18T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
+        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
+        "deadline": "Jan 11, 2027",
+        "deadline_iso": "2027-01-11T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Museum of Emotions #9",
+        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
+        "deadline": "Feb 22, 2027",
+        "deadline_iso": "2027-02-22T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -292,6 +292,14 @@
         "link": "https://bustler.net/competitions/latest/10596/persian-garden-suite-international-design-competition",
         "deadline": "Wed, Mar 31, 2027",
         "deadline_iso": "2027-03-31T00:00:00",
+        "description": "Listed on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Small Museum Pavilion — Copenhagen, Denmark | Architecture Competition",
+        "link": "https://bustler.net/competitions/latest/10672/small-museum-pavilion-copenhagen-denmark-architecture-competition",
+        "deadline": "Sat, Jan 30, 2027",
+        "deadline_iso": "2027-01-30T00:00:00",
         "description": "Listed on Bustler",
         "type": "competition"
     }
