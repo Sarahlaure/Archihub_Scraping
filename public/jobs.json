@@ -8,19 +8,11 @@
         "type": "job"
     },
     {
-        "title": "Senior Technologue en Architecture",
-        "link": "https://jobs.architecture.com/job/32782/senior-architectural-technologist/?LinkSource=HomePage",
-        "location": "Greater Manchester, Manchester",
+        "title": "Senior ff&e Designer d'Intérieur",
+        "link": "https://jobs.architecture.com/job/32753/senior-ff-and-e-interior-designer/?LinkSource=HomePage",
+        "location": "London (Hybrid)",
         "salary": "•",
-        "description": "Senior Architectural Technologist | Greater Manchester, Manchester | • | Negotiable",
-        "type": "job"
-    },
-    {
-        "title": "Architecte de Projet",
-        "link": "https://jobs.architecture.com/job/32734/project-architect/?LinkSource=HomePage",
-        "location": "London (Central), London (Greater)",
-        "salary": "•",
-        "description": "Project Architect | London (Central), London (Greater) | • | Competitive salary commensurate with ...",
+        "description": "Senior FF&E Interior Designer | London (Hybrid) | • | Up to £60,000",
         "type": "job"
     },
     {
@@ -29,6 +21,14 @@
         "location": "Wandsworth, London",
         "salary": "•",
         "description": "Architect or Experienced Part II Architectural ... | Wandsworth, London | • | £32,000-£45,000 Dependant on experience",
+        "type": "job"
+    },
+    {
+        "title": "Architecte de Projet",
+        "link": "https://jobs.architecture.com/job/32734/project-architect/?LinkSource=HomePage",
+        "location": "London (Central), London (Greater)",
+        "salary": "•",
+        "description": "Project Architect | London (Central), London (Greater) | • | Competitive salary commensurate with ...",
         "type": "job"
     }
 ]
