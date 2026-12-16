@@ -240,6 +240,22 @@
         "type": "competition"
     },
     {
+        "title": "LAGI 2027 Salt Lake City",
+        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
+        "deadline": "Apr 12, 2027",
+        "deadline_iso": "2027-04-12T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Bellano Cotton Mill Museum",
+        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
+        "deadline": "May 24, 2027",
+        "deadline_iso": "2027-05-24T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
         "title": "A global competition for students and emerging professionals by Gensler and IE School of Architecture & Design",
         "link": "https://bustler.net/competitions/10779/a-global-competition-for-students-and-emerging-professionals-by-gensler-and-ie-school-of-architecture-design",
         "deadline": "Feb 16, 2027",
@@ -264,26 +280,10 @@
         "type": "competition"
     },
     {
-        "title": "LAGI 2027 Salt Lake City",
-        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
-        "deadline": "Apr 12, 2027",
-        "deadline_iso": "2027-04-12T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "2027 Lyceum Fellowship - Town Housing",
-        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
-        "deadline": "May 27, 2027",
-        "deadline_iso": "2027-05-27T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "Bellano Cotton Mill Museum",
-        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
-        "deadline": "May 24, 2027",
-        "deadline_iso": "2027-05-24T00:00:00",
+        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
+        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
+        "deadline": "Jan 11, 2027",
+        "deadline_iso": "2027-01-11T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -292,14 +292,6 @@
         "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
         "deadline": "Feb 22, 2027",
         "deadline_iso": "2027-02-22T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "Outstanding Architecture and Design Thesis Award 2026 — Submit Your Final Degree Project",
-        "link": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project",
-        "deadline": "Jan 11, 2027",
-        "deadline_iso": "2027-01-11T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
