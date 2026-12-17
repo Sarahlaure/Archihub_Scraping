@@ -1,21 +1,5 @@
 [
     {
-        "title": "Architecte or experienced part ii architectural ...",
-        "link": "https://jobs.architecture.com/job/32741/architect-or-experienced-part-ii-architectural-assistant/?LinkSource=HomePage",
-        "location": "Wandsworth, London",
-        "salary": "•",
-        "description": "Architect or Experienced Part II Architectural ... | Wandsworth, London | • | £32,000-£45,000 Dependant on experience",
-        "type": "job"
-    },
-    {
-        "title": "Newly qualified Architecte",
-        "link": "https://jobs.architecture.com/job/32792/newly-qualified-architect/?LinkSource=HomePage",
-        "location": "Harrogate, North Yorkshire",
-        "salary": "•",
-        "description": "Newly Qualified Architect | Harrogate, North Yorkshire | • | £33000 - £38000 per annum + plus bene...",
-        "type": "job"
-    },
-    {
         "title": "Architectural Technicien",
         "link": "https://jobs.architecture.com/job/32779/architectural-technician/?LinkSource=HomePage",
         "location": "St Ives, Cambridgeshire",
@@ -29,6 +13,22 @@
         "location": "London (Central), London (Greater)",
         "salary": "•",
         "description": "Project Architect | London (Central), London (Greater) | • | Competitive salary commensurate with ...",
+        "type": "job"
+    },
+    {
+        "title": "Architecte or experienced part ii architectural ...",
+        "link": "https://jobs.architecture.com/job/32741/architect-or-experienced-part-ii-architectural-assistant/?LinkSource=HomePage",
+        "location": "Wandsworth, London",
+        "salary": "•",
+        "description": "Architect or Experienced Part II Architectural ... | Wandsworth, London | • | £32,000-£45,000 Dependant on experience",
+        "type": "job"
+    },
+    {
+        "title": "Architecte- healthcare projects",
+        "link": "https://jobs.architecture.com/job/32766/architect-healthcare-projects/?LinkSource=HomePage",
+        "location": "London (Central), London (Greater)",
+        "salary": "•",
+        "description": "Architect- Healthcare projects | London (Central), London (Greater) | • | Up to 65k",
         "type": "job"
     }
 ]
