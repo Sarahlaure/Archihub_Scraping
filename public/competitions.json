@@ -240,22 +240,6 @@
         "type": "competition"
     },
     {
-        "title": "LAGI 2027 Salt Lake City",
-        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
-        "deadline": "Apr 12, 2027",
-        "deadline_iso": "2027-04-12T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "Museum of Emotions #9",
-        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
-        "deadline": "Feb 22, 2027",
-        "deadline_iso": "2027-02-22T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "A global competition for students and emerging professionals by Gensler and IE School of Architecture & Design",
         "link": "https://bustler.net/competitions/10779/a-global-competition-for-students-and-emerging-professionals-by-gensler-and-ie-school-of-architecture-design",
         "deadline": "Feb 16, 2027",
@@ -264,26 +248,10 @@
         "type": "competition"
     },
     {
-        "title": "Bellano Cotton Mill Museum",
-        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
-        "deadline": "May 24, 2027",
-        "deadline_iso": "2027-05-24T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "New York High Falls Riverfront Market",
         "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
         "deadline": "Jan 18, 2027",
         "deadline_iso": "2027-01-18T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "2027 Lyceum Fellowship - Town Housing",
-        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
-        "deadline": "May 27, 2027",
-        "deadline_iso": "2027-05-27T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -304,10 +272,26 @@
         "type": "competition"
     },
     {
-        "title": "2027 AIA COTE® Top Ten for Students Competition",
-        "link": "https://bustler.net/competitions/10711/2027-aia-cote-top-ten-for-students-competition",
-        "deadline": "Jun 2, 2027",
-        "deadline_iso": "2027-06-02T00:00:00",
+        "title": "LAGI 2027 Salt Lake City",
+        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
+        "deadline": "Apr 12, 2027",
+        "deadline_iso": "2027-04-12T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Bellano Cotton Mill Museum",
+        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
+        "deadline": "May 24, 2027",
+        "deadline_iso": "2027-05-24T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Museum of Emotions #9",
+        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
+        "deadline": "Feb 22, 2027",
+        "deadline_iso": "2027-02-22T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },

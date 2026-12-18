@@ -8,14 +8,6 @@
         "type": "job"
     },
     {
-        "title": "Architecte de Projet",
-        "link": "https://jobs.architecture.com/job/32734/project-architect/?LinkSource=HomePage",
-        "location": "London (Central), London (Greater)",
-        "salary": "•",
-        "description": "Project Architect | London (Central), London (Greater) | • | Competitive salary commensurate with ...",
-        "type": "job"
-    },
-    {
         "title": "Architecte or experienced part ii architectural ...",
         "link": "https://jobs.architecture.com/job/32741/architect-or-experienced-part-ii-architectural-assistant/?LinkSource=HomePage",
         "location": "Wandsworth, London",
@@ -24,11 +16,19 @@
         "type": "job"
     },
     {
-        "title": "Architecte- healthcare projects",
-        "link": "https://jobs.architecture.com/job/32766/architect-healthcare-projects/?LinkSource=HomePage",
+        "title": "Technical Architecte",
+        "link": "https://jobs.architecture.com/job/32797/technical-architect/?LinkSource=HomePage",
+        "location": "Glasgow",
+        "salary": "•",
+        "description": "Technical Architect | Glasgow | • | £34000 - £40000 per annum + plus bene...",
+        "type": "job"
+    },
+    {
+        "title": "Architecte de Projet",
+        "link": "https://jobs.architecture.com/job/32734/project-architect/?LinkSource=HomePage",
         "location": "London (Central), London (Greater)",
         "salary": "•",
-        "description": "Architect- Healthcare projects | London (Central), London (Greater) | • | Up to 65k",
+        "description": "Project Architect | London (Central), London (Greater) | • | Competitive salary commensurate with ...",
         "type": "job"
     }
 ]
