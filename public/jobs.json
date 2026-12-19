@@ -1,13 +1,5 @@
 [
     {
-        "title": "Architectural Technicien",
-        "link": "https://jobs.architecture.com/job/32779/architectural-technician/?LinkSource=HomePage",
-        "location": "St Ives, Cambridgeshire",
-        "salary": "•",
-        "description": "Architectural Technician | St Ives, Cambridgeshire | • | £34,000 to £40,000 dependant on exper...",
-        "type": "job"
-    },
-    {
         "title": "Architecte or experienced part ii architectural ...",
         "link": "https://jobs.architecture.com/job/32741/architect-or-experienced-part-ii-architectural-assistant/?LinkSource=HomePage",
         "location": "Wandsworth, London",
@@ -16,11 +8,19 @@
         "type": "job"
     },
     {
-        "title": "Technical Architecte",
-        "link": "https://jobs.architecture.com/job/32797/technical-architect/?LinkSource=HomePage",
-        "location": "Glasgow",
+        "title": "Architecte Senior",
+        "link": "https://jobs.architecture.com/job/32813/senior-architect/?LinkSource=HomePage",
+        "location": "East Midlands Region",
         "salary": "•",
-        "description": "Technical Architect | Glasgow | • | £34000 - £40000 per annum + plus bene...",
+        "description": "Senior Architect | East Midlands Region | • | £45,000-£55,000 per year",
+        "type": "job"
+    },
+    {
+        "title": "Architectural Technicien",
+        "link": "https://jobs.architecture.com/job/32779/architectural-technician/?LinkSource=HomePage",
+        "location": "St Ives, Cambridgeshire",
+        "salary": "•",
+        "description": "Architectural Technician | St Ives, Cambridgeshire | • | £34,000 to £40,000 dependant on exper...",
         "type": "job"
     },
     {
