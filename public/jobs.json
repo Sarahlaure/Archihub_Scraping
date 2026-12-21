@@ -16,19 +16,19 @@
         "type": "job"
     },
     {
-        "title": "Architecte Senior",
-        "link": "https://jobs.architecture.com/job/32813/senior-architect/?LinkSource=HomePage",
-        "location": "East Midlands Region",
-        "salary": "•",
-        "description": "Senior Architect | East Midlands Region | • | £45,000-£55,000 per year",
-        "type": "job"
-    },
-    {
         "title": "Architecte de Projet",
         "link": "https://jobs.architecture.com/job/32734/project-architect/?LinkSource=HomePage",
         "location": "London (Central), London (Greater)",
         "salary": "•",
         "description": "Project Architect | London (Central), London (Greater) | • | Competitive salary commensurate with ...",
+        "type": "job"
+    },
+    {
+        "title": "Architecte Senior",
+        "link": "https://jobs.architecture.com/job/32813/senior-architect/?LinkSource=HomePage",
+        "location": "East Midlands Region",
+        "salary": "•",
+        "description": "Senior Architect | East Midlands Region | • | £45,000-£55,000 per year",
         "type": "job"
     }
 ]
