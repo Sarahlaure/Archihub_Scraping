@@ -48,6 +48,14 @@
         "type": "competition"
     },
     {
+        "title": "OBJECT, Rethinking the Everyday – International Design Competition",
+        "link": "https://competitions.archi/competition/object-rethinking-the-everyday-international-design-competition/",
+        "deadline": "20th February 2027",
+        "deadline_iso": "2027-02-20T00:00:00",
+        "description": "OBJECT invites architects, designers, students and makers to rethink an everyday object through computational design. How could the things we use every day respond better to changing human needs? Participants choose one of two themes, Everyday Reinve...",
+        "type": "competition"
+    },
+    {
         "title": "NOT.YET – Open Call for Contributions",
         "link": "https://competitions.archi/competition/not-yet-open-call-for-contributions/",
         "deadline": "21st December 2026",
@@ -80,27 +88,19 @@
         "type": "competition"
     },
     {
+        "title": "After Dark: Lighting Better Journeys from Street to Seat",
+        "link": "https://competitions.archi/competition/after-dark-lighting-better-journeys-from-street-to-seat/",
+        "deadline": "24th February 2027",
+        "deadline_iso": "2027-02-24T00:00:00",
+        "description": "Ideas Network Rail, working in partnership with the Royal Institute of British Architects (RIBA), together with the Society of Light and Lighting (SLL), a division of the Chartered Institution of Building Services Engineers (CIBSE), has launched Afte...",
+        "type": "competition"
+    },
+    {
         "title": "Architectural Essay Writing, 8th Cycle: ‘Living in Crisis’: Open Call",
         "link": "https://competitions.archi/competition/architectural-essay-writing-8th-cycle-living-in-crisis-open-call/",
         "deadline": "15th December 2026",
         "deadline_iso": "2026-12-15T00:00:00",
         "description": "Architectural Essay Writing Contest, 8th Cycle is the thirtieth initiative of the Architectural Journalism & Criticism Organization founded by architect Pappal Suneja to spread awareness about this subject and sow the seeds of inspiration to explore ...",
-        "type": "competition"
-    },
-    {
-        "title": "WAIDE Awards 2027 — Founding Edition",
-        "link": "https://competitions.archi/competition/waide-awards-2027-founding-edition/",
-        "deadline": "31st May 2027",
-        "deadline_iso": "2027-05-31T00:00:00",
-        "description": "View website WAIDE — World Architecture & Intelligent Design Ecosystem — invites architects, designers, studios, developers, multidisciplinary teams, students and emerging professionals worldwide to enter the WAIDE Awards 2027 — Founding Edition. The...",
-        "type": "competition"
-    },
-    {
-        "title": "Waterfront Relaxation Pavilion (Helsinki, Finland)",
-        "link": "https://competitions.archi/competition/waterfront-relaxation-pavilion-helsinki-finland/",
-        "deadline": "31st March 2027",
-        "deadline_iso": "2027-03-31T00:00:00",
-        "description": ", ideas competition (students welcome) ArchiCurate invites architects, landscape architects, students and multidisciplinary design teams worldwide to design a Waterfront Relaxation Pavilion on the Helsinki shoreline: a small, serene, climate-responsi...",
         "type": "competition"
     },
     {
@@ -232,14 +232,6 @@
         "type": "competition"
     },
     {
-        "title": "2027 AZ Awards: International Architecture and Design Competition",
-        "link": "https://bustler.net/competitions/10794/2027-az-awards-international-architecture-and-design-competition",
-        "deadline": "Feb 26, 2027",
-        "deadline_iso": "2027-02-26T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "Bellano Cotton Mill Museum",
         "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
         "deadline": "May 24, 2027",
@@ -248,18 +240,18 @@
         "type": "competition"
     },
     {
-        "title": "Buildner’s Unbuilt Award 2027",
-        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
-        "deadline": "Oct 18, 2027",
-        "deadline_iso": "2027-10-18T00:00:00",
+        "title": "2027 AZ Awards: International Architecture and Design Competition",
+        "link": "https://bustler.net/competitions/10794/2027-az-awards-international-architecture-and-design-competition",
+        "deadline": "Feb 26, 2027",
+        "deadline_iso": "2027-02-26T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "A global competition for students and emerging professionals by Gensler and IE School of Architecture & Design",
-        "link": "https://bustler.net/competitions/10779/a-global-competition-for-students-and-emerging-professionals-by-gensler-and-ie-school-of-architecture-design",
-        "deadline": "Feb 16, 2027",
-        "deadline_iso": "2027-02-16T00:00:00",
+        "title": "LAGI 2027 Salt Lake City",
+        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
+        "deadline": "Apr 12, 2027",
+        "deadline_iso": "2027-04-12T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -272,18 +264,34 @@
         "type": "competition"
     },
     {
-        "title": "New York High Falls Riverfront Market",
-        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
-        "deadline": "Jan 18, 2027",
-        "deadline_iso": "2027-01-18T00:00:00",
+        "title": "2027 Lyceum Fellowship - Town Housing",
+        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
+        "deadline": "May 27, 2027",
+        "deadline_iso": "2027-05-27T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "LAGI 2027 Salt Lake City",
-        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
-        "deadline": "Apr 12, 2027",
-        "deadline_iso": "2027-04-12T00:00:00",
+        "title": "A global competition for students and emerging professionals by Gensler and IE School of Architecture & Design",
+        "link": "https://bustler.net/competitions/10779/a-global-competition-for-students-and-emerging-professionals-by-gensler-and-ie-school-of-architecture-design",
+        "deadline": "Feb 16, 2027",
+        "deadline_iso": "2027-02-16T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Buildner’s Unbuilt Award 2027",
+        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
+        "deadline": "Oct 18, 2027",
+        "deadline_iso": "2027-10-18T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "New York High Falls Riverfront Market",
+        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
+        "deadline": "Jan 18, 2027",
+        "deadline_iso": "2027-01-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
