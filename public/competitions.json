@@ -48,6 +48,14 @@
         "type": "competition"
     },
     {
+        "title": "THE PUBLIC LAKEFRONT",
+        "link": "https://competitions.archi/competition/the-public-lakefront/",
+        "deadline": "14th May 2027",
+        "deadline_iso": "2027-05-14T00:00:00",
+        "description": "Terraviva launches THE PUBLIC LAKEFRONT, a new international architecture competition that invites  participants to reimagine a lakefront south of Lecco, Italy, reconnecting the community with the water  through welcoming public spaces for leisure an...",
+        "type": "competition"
+    },
+    {
         "title": "OBJECT, Rethinking the Everyday – International Design Competition",
         "link": "https://competitions.archi/competition/object-rethinking-the-everyday-international-design-competition/",
         "deadline": "20th February 2027",
@@ -232,14 +240,6 @@
         "type": "competition"
     },
     {
-        "title": "Bellano Cotton Mill Museum",
-        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
-        "deadline": "May 24, 2027",
-        "deadline_iso": "2027-05-24T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
         "title": "2027 AZ Awards: International Architecture and Design Competition",
         "link": "https://bustler.net/competitions/10794/2027-az-awards-international-architecture-and-design-competition",
         "deadline": "Feb 26, 2027",
@@ -248,34 +248,26 @@
         "type": "competition"
     },
     {
-        "title": "LAGI 2027 Salt Lake City",
-        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
-        "deadline": "Apr 12, 2027",
-        "deadline_iso": "2027-04-12T00:00:00",
+        "title": "New York High Falls Riverfront Market",
+        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
+        "deadline": "Jan 18, 2027",
+        "deadline_iso": "2027-01-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "Museum of Emotions #9",
-        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
-        "deadline": "Feb 22, 2027",
-        "deadline_iso": "2027-02-22T00:00:00",
+        "title": "2027 Steel Competition",
+        "link": "https://bustler.net/competitions/10712/2027-steel-competition",
+        "deadline": "Jun 2, 2027",
+        "deadline_iso": "2027-06-02T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "2027 Lyceum Fellowship - Town Housing",
-        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
-        "deadline": "May 27, 2027",
-        "deadline_iso": "2027-05-27T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "A global competition for students and emerging professionals by Gensler and IE School of Architecture & Design",
-        "link": "https://bustler.net/competitions/10779/a-global-competition-for-students-and-emerging-professionals-by-gensler-and-ie-school-of-architecture-design",
-        "deadline": "Feb 16, 2027",
-        "deadline_iso": "2027-02-16T00:00:00",
+        "title": "Bellano Cotton Mill Museum",
+        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
+        "deadline": "May 24, 2027",
+        "deadline_iso": "2027-05-24T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -288,10 +280,26 @@
         "type": "competition"
     },
     {
-        "title": "New York High Falls Riverfront Market",
-        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
-        "deadline": "Jan 18, 2027",
-        "deadline_iso": "2027-01-18T00:00:00",
+        "title": "LAGI 2027 Salt Lake City",
+        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
+        "deadline": "Apr 12, 2027",
+        "deadline_iso": "2027-04-12T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "A global competition for students and emerging professionals by Gensler and IE School of Architecture & Design",
+        "link": "https://bustler.net/competitions/10779/a-global-competition-for-students-and-emerging-professionals-by-gensler-and-ie-school-of-architecture-design",
+        "deadline": "Feb 16, 2027",
+        "deadline_iso": "2027-02-16T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "Museum of Emotions #9",
+        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
+        "deadline": "Feb 22, 2027",
+        "deadline_iso": "2027-02-22T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
