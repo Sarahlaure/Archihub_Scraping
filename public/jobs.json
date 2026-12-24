@@ -1,18 +1,10 @@
 [
     {
-        "title": "Architecte or experienced part ii architectural ...",
-        "link": "https://jobs.architecture.com/job/32741/architect-or-experienced-part-ii-architectural-assistant/?LinkSource=HomePage",
-        "location": "Wandsworth, London",
+        "title": "Architecte",
+        "link": "https://jobs.architecture.com/job/32740/architect/?LinkSource=HomePage",
+        "location": "Cambridge, Cambridgeshire",
         "salary": "•",
-        "description": "Architect or Experienced Part II Architectural ... | Wandsworth, London | • | £32,000-£45,000 Dependant on experience",
-        "type": "job"
-    },
-    {
-        "title": "Architecte Senior",
-        "link": "https://jobs.architecture.com/job/32813/senior-architect/?LinkSource=HomePage",
-        "location": "East Midlands Region",
-        "salary": "•",
-        "description": "Senior Architect | East Midlands Region | • | £45,000-£55,000 per year",
+        "description": "Architect | Cambridge, Cambridgeshire | • | Salary is commensurate with skills an...",
         "type": "job"
     },
     {
@@ -24,11 +16,19 @@
         "type": "job"
     },
     {
-        "title": "Architecte de Projet",
-        "link": "https://jobs.architecture.com/job/32734/project-architect/?LinkSource=HomePage",
-        "location": "London (Central), London (Greater)",
+        "title": "Architecte Senior",
+        "link": "https://jobs.architecture.com/job/32813/senior-architect/?LinkSource=HomePage",
+        "location": "East Midlands Region",
         "salary": "•",
-        "description": "Project Architect | London (Central), London (Greater) | • | Competitive salary commensurate with ...",
+        "description": "Senior Architect | East Midlands Region | • | £45,000-£55,000 per year",
+        "type": "job"
+    },
+    {
+        "title": "Architecte or experienced part ii architectural ...",
+        "link": "https://jobs.architecture.com/job/32741/architect-or-experienced-part-ii-architectural-assistant/?LinkSource=HomePage",
+        "location": "Wandsworth, London",
+        "salary": "•",
+        "description": "Architect or Experienced Part II Architectural ... | Wandsworth, London | • | £32,000-£45,000 Dependant on experience",
         "type": "job"
     }
 ]
