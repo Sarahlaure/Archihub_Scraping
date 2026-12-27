@@ -1,18 +1,10 @@
 [
     {
-        "title": "Architectural Technicien",
-        "link": "https://jobs.architecture.com/job/32779/architectural-technician/?LinkSource=HomePage",
-        "location": "St Ives, Cambridgeshire",
+        "title": "Architecte",
+        "link": "https://jobs.architecture.com/job/32773/architect/?LinkSource=HomePage",
+        "location": "Glasgow",
         "salary": "•",
-        "description": "Architectural Technician | St Ives, Cambridgeshire | • | £34,000 to £40,000 dependant on exper...",
-        "type": "job"
-    },
-    {
-        "title": "Senior Technologue en Architecture",
-        "link": "https://jobs.architecture.com/job/32801/senior-architectural-technologist/?LinkSource=HomePage",
-        "location": "London, City of London / London",
-        "salary": "•",
-        "description": "Senior Architectural Technologist | London, City of London / London | • | £50000 - £60000 per annum",
+        "description": "Architect | Glasgow | • | £35000 - £45000 per annum + plus bene...",
         "type": "job"
     },
     {
@@ -24,11 +16,19 @@
         "type": "job"
     },
     {
-        "title": "Experienced Assistant Architecte",
-        "link": "https://jobs.architecture.com/job/32787/experienced-architectural-assistant/?LinkSource=HomePage",
-        "location": "Hertfordshire",
+        "title": "Technologue en Architecture",
+        "link": "https://jobs.architecture.com/job/32800/architectural-technologist/?LinkSource=HomePage",
+        "location": "City of London, London / London",
         "salary": "•",
-        "description": "Experienced Architectural Assistant | Hertfordshire | • | £28000 - £32000 per annum + plus bene...",
+        "description": "Architectural Technologist | City of London, London / London | • | £40000 - £50000 per annum",
+        "type": "job"
+    },
+    {
+        "title": "Architectural Technicien",
+        "link": "https://jobs.architecture.com/job/32779/architectural-technician/?LinkSource=HomePage",
+        "location": "St Ives, Cambridgeshire",
+        "salary": "•",
+        "description": "Architectural Technician | St Ives, Cambridgeshire | • | £34,000 to £40,000 dependant on exper...",
         "type": "job"
     }
 ]
