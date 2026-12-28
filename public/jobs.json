@@ -1,10 +1,10 @@
 [
     {
-        "title": "Architecte",
-        "link": "https://jobs.architecture.com/job/32773/architect/?LinkSource=HomePage",
-        "location": "Glasgow",
+        "title": "Part ii Assistant Architecte",
+        "link": "https://jobs.architecture.com/job/32798/part-ii-architectural-assistant/?LinkSource=HomePage",
+        "location": "London (South), London (Greater)",
         "salary": "•",
-        "description": "Architect | Glasgow | • | £35000 - £45000 per annum + plus bene...",
+        "description": "Part II Architectural Assistant | London (South), London (Greater) | • | £33,000 - £40,000",
         "type": "job"
     },
     {
@@ -16,19 +16,19 @@
         "type": "job"
     },
     {
-        "title": "Technologue en Architecture",
-        "link": "https://jobs.architecture.com/job/32800/architectural-technologist/?LinkSource=HomePage",
-        "location": "City of London, London / London",
-        "salary": "•",
-        "description": "Architectural Technologist | City of London, London / London | • | £40000 - £50000 per annum",
-        "type": "job"
-    },
-    {
         "title": "Architectural Technicien",
         "link": "https://jobs.architecture.com/job/32779/architectural-technician/?LinkSource=HomePage",
         "location": "St Ives, Cambridgeshire",
         "salary": "•",
         "description": "Architectural Technician | St Ives, Cambridgeshire | • | £34,000 to £40,000 dependant on exper...",
+        "type": "job"
+    },
+    {
+        "title": "Technologue en Architecture/experienced part 2",
+        "link": "https://jobs.architecture.com/job/32804/architectural-technologist-experienced-part-2-/?LinkSource=HomePage",
+        "location": "Cardiff",
+        "salary": "•",
+        "description": "Architectural Technologist/Experienced Part 2 | Cardiff | • | £28000 - £34000 per annum + Company B...",
         "type": "job"
     }
 ]
