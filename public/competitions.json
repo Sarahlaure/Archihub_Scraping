@@ -240,10 +240,10 @@
         "type": "competition"
     },
     {
-        "title": "LAGI 2027 Salt Lake City",
-        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
-        "deadline": "Apr 12, 2027",
-        "deadline_iso": "2027-04-12T00:00:00",
+        "title": "Bellano Cotton Mill Museum",
+        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
+        "deadline": "May 24, 2027",
+        "deadline_iso": "2027-05-24T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -256,18 +256,26 @@
         "type": "competition"
     },
     {
-        "title": "Buildner’s Unbuilt Award 2027",
-        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
-        "deadline": "Oct 18, 2027",
-        "deadline_iso": "2027-10-18T00:00:00",
+        "title": "2027 AZ Awards: International Architecture and Design Competition",
+        "link": "https://bustler.net/competitions/10794/2027-az-awards-international-architecture-and-design-competition",
+        "deadline": "Feb 26, 2027",
+        "deadline_iso": "2027-02-26T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "Bellano Cotton Mill Museum",
-        "link": "https://bustler.net/competitions/10701/bellano-cotton-mill-museum",
-        "deadline": "May 24, 2027",
-        "deadline_iso": "2027-05-24T00:00:00",
+        "title": "LAGI 2027 Salt Lake City",
+        "link": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city",
+        "deadline": "Apr 12, 2027",
+        "deadline_iso": "2027-04-12T00:00:00",
+        "description": "Promoted on Bustler",
+        "type": "competition"
+    },
+    {
+        "title": "New York High Falls Riverfront Market",
+        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
+        "deadline": "Jan 18, 2027",
+        "deadline_iso": "2027-01-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -280,18 +288,10 @@
         "type": "competition"
     },
     {
-        "title": "2027 AZ Awards: International Architecture and Design Competition",
-        "link": "https://bustler.net/competitions/10794/2027-az-awards-international-architecture-and-design-competition",
-        "deadline": "Feb 26, 2027",
-        "deadline_iso": "2027-02-26T00:00:00",
-        "description": "Promoted on Bustler",
-        "type": "competition"
-    },
-    {
-        "title": "New York High Falls Riverfront Market",
-        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
-        "deadline": "Jan 18, 2027",
-        "deadline_iso": "2027-01-18T00:00:00",
+        "title": "Buildner’s Unbuilt Award 2027",
+        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
+        "deadline": "Oct 18, 2027",
+        "deadline_iso": "2027-10-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -320,10 +320,10 @@
         "type": "competition"
     },
     {
-        "title": "Persian Garden Suite International Design Competition",
-        "link": "https://bustler.net/competitions/latest/10596/persian-garden-suite-international-design-competition",
-        "deadline": "Wed, Mar 31, 2027",
-        "deadline_iso": "2027-03-31T00:00:00",
+        "title": "Superior Design Award",
+        "link": "https://bustler.net/competitions/latest/10556/superior-design-award",
+        "deadline": "Thu, Dec 31, 2026",
+        "deadline_iso": "2026-12-31T00:00:00",
         "description": "Listed on Bustler",
         "type": "competition"
     }
