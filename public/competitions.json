@@ -48,6 +48,14 @@
         "type": "competition"
     },
     {
+        "title": "Mediterranean Layers Competition",
+        "link": "https://competitions.archi/competition/mediterranean-layers-competition/",
+        "deadline": "5th March 2027",
+        "deadline_iso": "2027-03-05T00:00:00",
+        "description": "Terraviva launches MEDITERRANEAN LAYERS, a new international architecture competition that invites  participants to imagine a greener way of living in Livorno through the design of sustainable homes and a  new public park…  Prizes up to 15.000 € will...",
+        "type": "competition"
+    },
+    {
         "title": "RIGA DESIGN INSTALLATION",
         "link": "https://competitions.archi/competition/riga-design-installation/",
         "deadline": "16th April 2027",
@@ -93,22 +101,6 @@
         "deadline": "7th January 2027",
         "deadline_iso": "2027-01-07T00:00:00",
         "description": "call Virtual residency in Spanish with a fee — please note this is not a free competition and there are no prizes. Organizer: LIGHT.LAB, research and education initiative of Sophya Acosta Lighting Design Studio (Barcelona ~ Buenos Aires), guided by S...",
-        "type": "competition"
-    },
-    {
-        "title": "FASSA BORTOLO INTERNATIONAL AWARD FOR SUSTAINABLE ARCHITECTURE",
-        "link": "https://competitions.archi/competition/fassa-bortolo-international-award-for-sustainable-architecture/",
-        "deadline": "7th April 2027",
-        "deadline_iso": "2027-04-07T00:00:00",
-        "description": "call built projects section The Award is open to new buildings, renovation and refurbishment projects, extensions to existing buildings, urban planning schemes, landscape architecture projects and other works that interpret the principles of sustaina...",
-        "type": "competition"
-    },
-    {
-        "title": "After Dark: Lighting Better Journeys from Street to Seat",
-        "link": "https://competitions.archi/competition/after-dark-lighting-better-journeys-from-street-to-seat/",
-        "deadline": "24th February 2027",
-        "deadline_iso": "2027-02-24T00:00:00",
-        "description": "Ideas Network Rail, working in partnership with the Royal Institute of British Architects (RIBA), together with the Society of Light and Lighting (SLL), a division of the Chartered Institution of Building Services Engineers (CIBSE), has launched Afte...",
         "type": "competition"
     },
     {
@@ -248,18 +240,18 @@
         "type": "competition"
     },
     {
-        "title": "2027 Lyceum Fellowship - Town Housing",
-        "link": "https://bustler.net/competitions/10679/2027-lyceum-fellowship-town-housing",
-        "deadline": "May 27, 2027",
-        "deadline_iso": "2027-05-27T00:00:00",
+        "title": "2027 Concrete Masonry Competition",
+        "link": "https://bustler.net/competitions/10713/2027-concrete-masonry-competition",
+        "deadline": "Jun 2, 2027",
+        "deadline_iso": "2027-06-02T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "New York High Falls Riverfront Market",
-        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
-        "deadline": "Jan 18, 2027",
-        "deadline_iso": "2027-01-18T00:00:00",
+        "title": "Buildner’s Unbuilt Award 2027",
+        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
+        "deadline": "Oct 18, 2027",
+        "deadline_iso": "2027-10-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -272,18 +264,18 @@
         "type": "competition"
     },
     {
-        "title": "Museum of Emotions #9",
-        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
-        "deadline": "Feb 22, 2027",
-        "deadline_iso": "2027-02-22T00:00:00",
+        "title": "New York High Falls Riverfront Market",
+        "link": "https://bustler.net/competitions/10546/new-york-high-falls-riverfront-market",
+        "deadline": "Jan 18, 2027",
+        "deadline_iso": "2027-01-18T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
     {
-        "title": "Buildner’s Unbuilt Award 2027",
-        "link": "https://bustler.net/competitions/10673/buildner-s-unbuilt-award-2027",
-        "deadline": "Oct 18, 2027",
-        "deadline_iso": "2027-10-18T00:00:00",
+        "title": "Museum of Emotions #9",
+        "link": "https://bustler.net/competitions/10578/museum-of-emotions-9",
+        "deadline": "Feb 22, 2027",
+        "deadline_iso": "2027-02-22T00:00:00",
         "description": "Promoted on Bustler",
         "type": "competition"
     },
@@ -320,10 +312,10 @@
         "type": "competition"
     },
     {
-        "title": "Superior Design Award",
-        "link": "https://bustler.net/competitions/latest/10556/superior-design-award",
-        "deadline": "Thu, Dec 31, 2026",
-        "deadline_iso": "2026-12-31T00:00:00",
+        "title": "Persian Garden Suite International Design Competition",
+        "link": "https://bustler.net/competitions/latest/10596/persian-garden-suite-international-design-competition",
+        "deadline": "Wed, Mar 31, 2027",
+        "deadline_iso": "2027-03-31T00:00:00",
         "description": "Listed on Bustler",
         "type": "competition"
     }
